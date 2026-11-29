@@ -1,0 +1,19 @@
+{
+  "init": true,
+  "morning_date": "",
+  "night_date": "",
+  "seen_news": [
+    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
+    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "Trump-linked crypto token WLFI plunges 50% to record lows",
+    "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "Here\u2019s what happened in crypto today",
+    "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+    "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+    "Binance plans Asia hub in Bhutan, receives preliminary approval"
+  ],
+  "alerted_cooldown": {},
+  "active_trades": {}
+}
