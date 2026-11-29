@@ -8,7 +8,7 @@ import requests
 
 # ================= CONFIGURATION =================
 CFG = {
-    "telegram_token": "YAHAN_APNA_NAYA_CRYPTO_BOT_TOKEN_PASTE_KAREIN",
+    "telegram_token": "8931332082:AAGJjldXlwqDQTudK8sMEqlyYhZOjCstsy0",
     "telegram_chat_id": "8614440597",
     "state_file": "crypto_master_v2_state.json",
     "usdt_inr": 86.5,
