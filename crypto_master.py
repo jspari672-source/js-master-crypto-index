@@ -8,9 +8,9 @@ import requests
 
 # ================= CONFIGURATION =================
 CFG = {
-    "telegram_token": "8931332082:AAGJjldXlwqDQTudK8sMEqlyYhZOjCstsy0",
+    "telegram_token": "8931332082:AAGJjldXIwqDQTudK8sMEqlyYhZOjCstsy0",
     "telegram_chat_id": "8614440597",
-    "state_file": "crypto_master_v2_state.json",
+    "state_file": "crypto_master_v3_state.json",
     "usdt_inr": 86.5,
     "min_vol_ratio": 1.8,      # Confirmed Breakout/Breakdown ke liye 1.8x Volume
     "whale_vol_ratio": 3.0,    # Badi News / Whale Shock ke liye 3.0x Volume
