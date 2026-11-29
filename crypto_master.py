@@ -6,7 +6,6 @@ import pandas as pd
 import yfinance as yf
 import requests
 
-# ================= CONFIGURATION =================
 CFG = {
     "telegram_token": "8931332082:AAGJjldXIwqDQTudK8sMEqlyYhZOjCstsy0",
     "default_chat_id": "8614440597",
@@ -64,22 +63,21 @@ def get_active_chat_ids():
             cid = item.get("message", {}).get("chat", {}).get("id")
             if cid:
                 ids.add(str(cid))
-    except Exception as e:
-        print("getUpdates error:", e)
+    except Exception:
+        pass
     return list(ids)
 
 def notify(msg, chat_ids):
     print(f"[{now_ist():%d-%b %I:%M %p}]\n{msg}\n")
     for cid in chat_ids:
         try:
-            resp = requests.post(
+            requests.post(
                 f"https://api.telegram.org/bot{CFG['telegram_token']}/sendMessage",
                 data={"chat_id": cid, "text": msg},
                 timeout=15,
             )
-            print(f"Send to {cid} status: {resp.status_code} | {resp.text[:120]}")
         except Exception as e:
-            print(f"Telegram error ({cid}):", e)
+            print("Telegram error:", e)
 
 def load_state():
     default = {
@@ -270,4 +268,126 @@ def analyze_coin(ticker, category):
 
 def track_crypto_trades(state, chat_ids):
     closed = []
-    for ticker, trade in list(state["
+    trades = state.get("active_trades", {})
+    for ticker, trade in list(trades.items()):
+        try:
+            df = yf.download(ticker, period="1d", interval="15m", progress=False)
+            if isinstance(df.columns, pd.MultiIndex):
+                df.columns = df.columns.get_level_values(0)
+            if df.empty:
+                continue
+            ltp = float(df["Close"].iloc[-1])
+            sym = ticker.replace("-USD", "/USDT")
+            side = trade.get("side", "BUY")
+
+            t1_hit = (ltp >= trade["t1"]) if side == "BUY" else (ltp <= trade["t1"])
+            t2_hit = (ltp >= trade["t2"]) if side == "BUY" else (ltp <= trade["t2"])
+            sl_hit = (ltp <= trade["sl"]) if side == "BUY" else (ltp >= trade["sl"])
+
+            if t1_hit and not trade.get("t1_hit"):
+                trade["t1_hit"] = True
+                notify(
+                    f"🎯 CRYPTO {side} TARGET 1 HIT! | {sym}\n"
+                    f"Entry: {fmt_price(trade['entry'])} -> Current: {fmt_price(ltp)} (+6%)\n"
+                    f"✅ 50% Profit book karein aur SL ko Entry par trail karein!",
+                    chat_ids
+                )
+            elif t2_hit:
+                notify(
+                    f"🏆 CRYPTO {side} TARGET 2 HIT! | {sym}\n"
+                    f"Entry: {fmt_price(trade['entry'])} -> Exit: {fmt_price(ltp)} (+10%)\n"
+                    f"💰 Poora profit book karein!",
+                    chat_ids
+                )
+                closed.append(ticker)
+            elif sl_hit:
+                notify(
+                    f"🛑 CRYPTO {side} STOP-LOSS HIT! | {sym}\n"
+                    f"Entry: {fmt_price(trade['entry'])} -> Exit: {fmt_price(ltp)} (-3%)\n"
+                    f"⚠️ Position exit karein.",
+                    chat_ids
+                )
+                closed.append(ticker)
+        except Exception:
+            pass
+
+    for ticker in closed:
+        del trades[ticker]
+
+def main():
+    state = load_state()
+    chat_ids = get_active_chat_ids()
+    n = now_ist()
+    today_str = n.strftime("%Y-%m-%d")
+    now_ts = int(dt.datetime.now(dt.timezone.utc).timestamp())
+
+    if not state["init"]:
+        state["init"] = True
+        notify(
+            "🚀 JS MASTER CRYPTO & INDEX BOT LIVE (24x7)!\n"
+            "✅ Global Crypto Index (BTC, ETH, SOL, BNB, XRP)\n"
+            "✅ Confirmed BUY & SELL Breakout/Breakdown Signals\n"
+            "✅ Live Breaking Crypto News & Whale Shock Detector",
+            chat_ids
+        )
+        notify(get_crypto_index_summary(), chat_ids)
+
+    check_breaking_crypto_news(state, chat_ids)
+
+    if n.hour == 9 and 0 <= n.minute <= 20 and state["morning_date"] != today_str:
+        state["morning_date"] = today_str
+        notify("🌅 GOOD MORNING CRYPTO TRADER!\n\n" + get_crypto_index_summary(), chat_ids)
+
+    if n.hour == 21 and 0 <= n.minute <= 20 and state["night_date"] != today_str:
+        state["night_date"] = today_str
+        active_list = ", ".join([f"{k.replace('-USD', '')}({v.get('side','BUY')})" for k, v in state["active_trades"].items()]) or "None"
+        notify(
+            "🌙 NIGHT CRYPTO MARKET UPDATE\n\n"
+            + get_crypto_index_summary()
+            + f"\n\n📌 Active Crypto Positions: {active_list}",
+            chat_ids
+        )
+
+    track_crypto_trades(state, chat_ids)
+
+    for ticker, category in COINS.items():
+        last_alert = state["alerted_cooldown"].get(ticker, 0)
+        if (now_ts - last_alert) < (6 * 3600) or ticker in state["active_trades"]:
+            continue
+
+        res = analyze_coin(ticker, category)
+        if res:
+            state["alerted_cooldown"][ticker] = now_ts
+            state["active_trades"][ticker] = {
+                "side": res["side"],
+                "entry": res["price"],
+                "sl": res["sl"],
+                "t1": res["t1"],
+                "t2": res["t2"],
+                "t1_hit": False
+            }
+
+            side_icon = "🟢 CONFIRMED BUY (LONG)" if res["side"] == "BUY" else "🔴 CONFIRMED SELL (SHORT)"
+            msg = (
+                f"{side_icon}\n"
+                f"⚡ Trigger: {res['trigger']}\n"
+                f"━━━━━━━━━━━━━━━━━━━━━━\n"
+                f"🪙 Coin: {res['symbol']} ({res['category']})\n"
+                f"📍 ENTRY: {fmt_price(res['price'])} (~₹{res['inr_price']:,}) [1h: {res['chg_1h']:+.2f}% | 24h: {res['chg_24h']:+.2f}%]\n"
+                f"🛑 STOP-LOSS: {fmt_price(res['sl'])} (3%)\n"
+                f"🎯 TARGET 1: {fmt_price(res['t1'])} (6%)\n"
+                f"🏆 TARGET 2: {fmt_price(res['t2'])} (10%)\n"
+                f"━━━━━━━━━━━━━━━━━━━━━━\n"
+                f"📋 COIN A-TO-Z TECHNICAL DATA:\n"
+                f"• EMA Levels: 20E {fmt_price(res['ema20'])} | 50E {fmt_price(res['ema50'])} | 200E {fmt_price(res['ema200'])}\n"
+                f"• RSI (14): {res['rsi']}\n"
+                f"• Volume Spike: {res['vol_ratio']}x (20-Hour Avg se zyada)\n"
+                f"• 14D High/Low: {fmt_price(res['high_14d'])} / {fmt_price(res['low_14d'])}\n"
+                f"• Support: {fmt_price(res['support'])} | Resistance: {fmt_price(res['resistance'])}"
+            )
+            notify(msg, chat_ids)
+
+    save_state(state)
+
+if __name__ == "__main__":
+    main()
