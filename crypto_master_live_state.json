@@ -3,7 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Trump-linked crypto token WLFI plunges 50% to record lows",
     "Musk says Google is interested in renting more computing capacity from SpaceX",
     "Here\u2019s what happened in crypto today",
     "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -52,7 +51,8 @@
     "Trump signs law making data centers pay their own grid costs",
     "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
     "Upbit parent co-founder tenders resignation over regulatory hurdles",
-    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier"
+    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019"
   ],
   "alerted_cooldown": {},
   "active_trades": {}
