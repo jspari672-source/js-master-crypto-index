@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-    "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
-    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
     "Trump-linked crypto token WLFI plunges 50% to record lows",
     "Musk says Google is interested in renting more computing capacity from SpaceX",
     "Here\u2019s what happened in crypto today",
@@ -47,7 +43,16 @@
     "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
     "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
     "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-    "Ex-White House crypto adviser leaves door open to partial CLARITY revival"
+    "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+    "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+    "CFTC proposes new protections for retail investors as it embraces prediction markets",
+    "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+    "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+    "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+    "Trump signs law making data centers pay their own grid costs",
+    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
+    "Upbit parent co-founder tenders resignation over regulatory hurdles",
+    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier"
   ],
   "alerted_cooldown": {},
   "active_trades": {}
