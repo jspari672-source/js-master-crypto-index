@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Musk says Google is interested in renting more computing capacity from SpaceX",
-    "Here\u2019s what happened in crypto today",
-    "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
     "Binance plans Asia hub in Bhutan, receives preliminary approval",
     "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
     "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
@@ -52,7 +48,11 @@
     "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
     "Upbit parent co-founder tenders resignation over regulatory hurdles",
     "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019"
+    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
+    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "Coinbase chief Armstrong says crypto will become preferred currency of AI"
   ],
   "alerted_cooldown": {},
   "active_trades": {}
