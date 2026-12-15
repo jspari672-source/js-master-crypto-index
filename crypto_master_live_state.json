@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-    "Prediction market court moves will take some time: State of Crypto",
-    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
     "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest",
     "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
     "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -52,7 +48,11 @@
     "Here\u2019s what happened in crypto today",
     "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
     "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-    "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest"
+    "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+    "US states sue to block CFTC\u2019s new prediction market rule",
+    "Trezor says more data leaked from Skladon, affecting 114K customers",
+    "Massachusetts top court upholds ban on Kalshi sports contracts",
+    "US regulator kicks off stablecoin licensing under new federal rules"
   ],
   "alerted_cooldown": {},
   "active_trades": {}
