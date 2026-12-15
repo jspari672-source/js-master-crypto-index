@@ -3,11 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest",
-    "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-    "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-    "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
     "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
     "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
     "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
@@ -52,7 +47,12 @@
     "US states sue to block CFTC\u2019s new prediction market rule",
     "Trezor says more data leaked from Skladon, affecting 114K customers",
     "Massachusetts top court upholds ban on Kalshi sports contracts",
-    "US regulator kicks off stablecoin licensing under new federal rules"
+    "US regulator kicks off stablecoin licensing under new federal rules",
+    "WisdomTree secures SEC relief for tokenized ETF shares",
+    "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+    "Bank of England lays out final terms for sterling stablecoins",
+    "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+    "US stablecoin rules could push Circle and SoFi toward Treasurys"
   ],
   "alerted_cooldown": {},
   "active_trades": {}
