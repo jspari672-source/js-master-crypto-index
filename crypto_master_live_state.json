@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-    "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-    "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
-    "Bitcoin ETFs post worst month on record with $6.2B in outflows",
     "Trump Media borrows $450M against Bitcoin to repay convertible debt",
     "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
     "Kalshi to stop taking sports bets from New Yorkers under 21",
@@ -52,8 +48,41 @@
     "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
     "Bank of England lays out final terms for sterling stablecoins",
     "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-    "US stablecoin rules could push Circle and SoFi toward Treasurys"
+    "US stablecoin rules could push Circle and SoFi toward Treasurys",
+    "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+    "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+    "Crypto insurers could scrutinize post-quantum plans at next renewals",
+    "Ava Labs CEO denies promoting prediction markets amid Turkey probe"
   ],
-  "alerted_cooldown": {},
-  "active_trades": {}
+  "alerted_cooldown": {
+    "BTC-USD": 1797414626,
+    "DOGE-USD": 1797414626,
+    "AAVE-USD": 1797414626
+  },
+  "active_trades": {
+    "BTC-USD": {
+      "side": "SELL",
+      "entry": 43794.53125,
+      "sl": 45108.3671875,
+      "t1": 41166.859375,
+      "t2": 39415.078125,
+      "t1_hit": false
+    },
+    "DOGE-USD": {
+      "side": "SELL",
+      "entry": 0.04360000044107437,
+      "sl": 0.0449080004543066,
+      "t1": 0.04098400041460991,
+      "t2": 0.039240000396966936,
+      "t1_hit": false
+    },
+    "AAVE-USD": {
+      "side": "SELL",
+      "entry": 85.38999938964844,
+      "sl": 87.9516993713379,
+      "t1": 80.26659942626952,
+      "t2": 76.8509994506836,
+      "t1_hit": false
+    }
+  }
 }
