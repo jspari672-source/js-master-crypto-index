@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-    "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
-    "Kalshi to stop taking sports bets from New Yorkers under 21",
-    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
     "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
     "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
     "Bitcoin ETF outflow streak nears record as holders face 25% losses",
@@ -52,7 +48,11 @@
     "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
     "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
     "Crypto insurers could scrutinize post-quantum plans at next renewals",
-    "Ava Labs CEO denies promoting prediction markets amid Turkey probe"
+    "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+    "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+    "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+    "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
