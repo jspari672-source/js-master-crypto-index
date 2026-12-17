@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-    "South Korea delays crypto income tax for fourth time",
-    "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-    "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
     "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
     "The U.S. just issued a quantum security warning that could put bitcoin\u2019s math to the test",
     "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
@@ -52,7 +48,11 @@
     "Robinhood joins crypto firms seeking US national bank charters",
     "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
     "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-    "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019"
+    "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+    "Tokenized stocks find an unlikely growth engine in memecoins",
+    "Fireblocks claims its security tool prevented $500M in potential crypto theft"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
