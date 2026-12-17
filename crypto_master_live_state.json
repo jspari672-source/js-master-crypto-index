@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-    "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-    "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-    "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
     "CFTC proposes new protections for retail investors as it embraces prediction markets",
     "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -52,7 +48,11 @@
     "Fireblocks claims its security tool prevented $500M in potential crypto theft",
     "Russia, Brazil move to close gaps in crypto regulation",
     "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-    "Crypto lobby resets Washington strategy as Democrats take Congress"
+    "Crypto lobby resets Washington strategy as Democrats take Congress",
+    "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "Japan\u2019s megabanks near stablecoin trading approval: Report",
+    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
