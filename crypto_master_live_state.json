@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-    "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-    "New York judge bars Kalshi from offering sports contracts to under-21s",
     "Amazon enters open-weight AI race with first frontier model, Ergo",
     "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
     "South Korea delays crypto income tax for fourth time",
@@ -52,7 +48,11 @@
     "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
     "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
     "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment"
+    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+    "SEC staff says certain DeFi lending activities don\u2019t require registration",
+    "Robinhood joins crypto firms seeking US national bank charters",
+    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "Commodity markets split on 24/7 trading as crypto platforms gain ground"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
@@ -74,14 +74,6 @@
       "sl": 0.0449080004543066,
       "t1": 0.04098400041460991,
       "t2": 0.039240000396966936,
-      "t1_hit": false
-    },
-    "AAVE-USD": {
-      "side": "SELL",
-      "entry": 85.38999938964844,
-      "sl": 87.9516993713379,
-      "t1": 80.26659942626952,
-      "t2": 76.8509994506836,
       "t1_hit": false
     }
   }
