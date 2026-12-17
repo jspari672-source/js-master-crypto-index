@@ -3,7 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Amazon enters open-weight AI race with first frontier model, Ergo",
     "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
     "South Korea delays crypto income tax for fourth time",
     "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
@@ -52,29 +51,13 @@
     "SEC staff says certain DeFi lending activities don\u2019t require registration",
     "Robinhood joins crypto firms seeking US national bank charters",
     "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-    "Commodity markets split on 24/7 trading as crypto platforms gain ground"
+    "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
     "DOGE-USD": 1797414626,
     "AAVE-USD": 1797414626
   },
-  "active_trades": {
-    "BTC-USD": {
-      "side": "SELL",
-      "entry": 43794.53125,
-      "sl": 45108.3671875,
-      "t1": 41166.859375,
-      "t2": 39415.078125,
-      "t1_hit": false
-    },
-    "DOGE-USD": {
-      "side": "SELL",
-      "entry": 0.04360000044107437,
-      "sl": 0.0449080004543066,
-      "t1": 0.04098400041460991,
-      "t2": 0.039240000396966936,
-      "t1_hit": false
-    }
-  }
+  "active_trades": {}
 }
