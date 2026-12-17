@@ -3,9 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-    "The U.S. just issued a quantum security warning that could put bitcoin\u2019s math to the test",
-    "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
     "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
     "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
     "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
@@ -52,7 +49,10 @@
     "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
     "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
     "Tokenized stocks find an unlikely growth engine in memecoins",
-    "Fireblocks claims its security tool prevented $500M in potential crypto theft"
+    "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "Russia, Brazil move to close gaps in crypto regulation",
+    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+    "Crypto lobby resets Washington strategy as Democrats take Congress"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
