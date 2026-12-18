@@ -3,8 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-    "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
     "Trump signs law making data centers pay their own grid costs",
     "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
     "Upbit parent co-founder tenders resignation over regulatory hurdles",
@@ -52,7 +50,9 @@
     "Japan\u2019s megabanks near stablecoin trading approval: Report",
     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
     "Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "Block agrees to $964M penalty over Cash App anti-money laundering failures"
+    "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
