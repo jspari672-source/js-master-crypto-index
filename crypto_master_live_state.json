@@ -3,8 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "CFTC proposes new protections for retail investors as it embraces prediction markets",
-    "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
     "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
     "Trump signs law making data centers pay their own grid costs",
@@ -52,7 +50,9 @@
     "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
     "Base forms quantum security group with Coinbase, Ledger and Uniswap",
     "Japan\u2019s megabanks near stablecoin trading approval: Report",
-    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
+    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+    "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "Block agrees to $964M penalty over Cash App anti-money laundering failures"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
