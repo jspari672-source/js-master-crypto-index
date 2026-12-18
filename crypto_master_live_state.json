@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Trump signs law making data centers pay their own grid costs",
-    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
-    "Upbit parent co-founder tenders resignation over regulatory hurdles",
-    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
     "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
     "Sports betting reportedly linked to increases in US bankruptcy, suicide",
     "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -52,7 +48,11 @@
     "Coinbase joins OKX in offering retail perpetual futures in Australia",
     "Block agrees to $964M penalty over Cash App anti-money laundering failures",
     "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade"
+    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+    "Bitget secures Dubai license for spot and margin crypto trading",
+    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "OKX credits regulated derivatives for its European volume surge"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
