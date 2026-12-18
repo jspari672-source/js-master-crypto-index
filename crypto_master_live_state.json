@@ -3,7 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
     "Sports betting reportedly linked to increases in US bankruptcy, suicide",
     "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
     "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -52,7 +51,8 @@
     "Bitget secures Dubai license for spot and margin crypto trading",
     "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
     "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-    "OKX credits regulated derivatives for its European volume surge"
+    "OKX credits regulated derivatives for its European volume surge",
+    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
