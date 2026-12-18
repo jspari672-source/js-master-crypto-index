@@ -3,10 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-    "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-    "Coinbase chief Armstrong says crypto will become preferred currency of AI",
     "Here\u2019s what happened in crypto today",
     "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
     "Bitcoin snaps 9-week losing streak with nearly 3% gain",
@@ -52,7 +48,11 @@
     "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
     "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
     "OKX credits regulated derivatives for its European volume surge",
-    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
+    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "Binance restricts KuCoin transactions following EU sanctions",
+    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+    "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "French Parliament passes 2027 budget without stablecoin swap tax"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797414626,
