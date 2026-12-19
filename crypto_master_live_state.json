@@ -55,9 +55,18 @@
     "French Parliament passes 2027 budget without stablecoin swap tax"
   ],
   "alerted_cooldown": {
-    "BTC-USD": 1797414626,
+    "BTC-USD": 1797666803,
     "DOGE-USD": 1797414626,
     "AAVE-USD": 1797414626
   },
-  "active_trades": {}
+  "active_trades": {
+    "BTC-USD": {
+      "side": "BUY",
+      "entry": 47241.44140625,
+      "sl": 45824.1981640625,
+      "t1": 50075.927890625004,
+      "t2": 51965.585546875,
+      "t1_hit": false
+    }
+  }
 }
