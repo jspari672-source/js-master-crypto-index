@@ -31,7 +31,7 @@ jobs:
           MAX_TRADES_PER_DAY: "6"
           CRYPTO_LEVERAGE: "3"
           CRYPTO_BATCH_LIMIT: "40"
-        run: python3 master_bot.py
+        run: python3 crypto_master.py
 
       - name: Save state
         run: |
