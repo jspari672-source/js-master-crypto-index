@@ -31,8 +31,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 # ======================= CONFIGURATION =======================
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8931332082:AAGJjIdXlwqDQTudK8sMEqlyYhZOjCstsy0")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "8614440597")
 
 # Risk & Sizing Rules (INR)
 CAPITAL_INR = float(os.getenv("CAPITAL_INR", "25000"))
