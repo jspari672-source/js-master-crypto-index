@@ -3,8 +3,6 @@
   "morning_date": "",
   "night_date": "",
   "seen_news": [
-    "Here\u2019s what happened in crypto today",
-    "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
     "Bitcoin snaps 9-week losing streak with nearly 3% gain",
     "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
     "US states sue to block CFTC\u2019s new prediction market rule",
@@ -52,7 +50,9 @@
     "Binance restricts KuCoin transactions following EU sanctions",
     "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
     "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "French Parliament passes 2027 budget without stablecoin swap tax"
+    "French Parliament passes 2027 budget without stablecoin swap tax",
+    "Ethereum wallets should be quantum-safe without moving funds in 2027",
+    "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
   ],
   "alerted_cooldown": {
     "BTC-USD": 1797666803,
