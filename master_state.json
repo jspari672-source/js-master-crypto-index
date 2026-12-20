@@ -1,7 +1,11 @@
 {
   "date": "2026-12-20",
-  "sent": [],
-  "trades_today": 0,
-  "loss_at_risk": 0.0,
-  "crypto_offset": 80
+  "sent": [
+    "CRYPTO:BMT:sell:2026-12-20-15",
+    "CRYPTO:BOME:sell:2026-12-20-15",
+    "CRYPTO:CETUS:sell:2026-12-20-15"
+  ],
+  "trades_today": 3,
+  "loss_at_risk": 1500.0,
+  "crypto_offset": 120
 }
