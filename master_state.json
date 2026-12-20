@@ -1,9 +1,13 @@
 {
   "date": "2026-12-21",
   "sent": [
-    "CRYPTO:DENT:sell:2026-12-20-18"
+    "CRYPTO:DENT:sell:2026-12-20-18",
+    "CRYPTO:ENJ:sell:2026-12-20-21",
+    "CRYPTO:ENSO:sell:2026-12-20-21",
+    "CRYPTO:EQTY:buy:2026-12-20-21",
+    "CRYPTO:ESPORTS:sell:2026-12-20-21"
   ],
-  "trades_today": 1,
-  "loss_at_risk": 500.0,
-  "crypto_offset": 160
+  "trades_today": 5,
+  "loss_at_risk": 2500.0,
+  "crypto_offset": 200
 }
