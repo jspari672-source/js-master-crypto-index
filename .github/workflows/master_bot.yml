@@ -1,0 +1,43 @@
+name: A-to-Z Master Trading Bot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-master-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Master Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CAPITAL_INR: "25000"
+          MAX_LOSS_PER_TRADE_INR: "500"
+          MAX_DAILY_LOSS_INR: "1500"
+          MAX_TRADES_PER_DAY: "6"
+          CRYPTO_LEVERAGE: "3"
+          CRYPTO_BATCH_LIMIT: "40"
+        run: python3 master_bot.py
+
+      - name: Save state
+        run: |
+          if [ -f master_state.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add master_state.json
+            git diff --staged --quiet || (git commit -m "chore: update master_state.json" && git push)
+          fi
