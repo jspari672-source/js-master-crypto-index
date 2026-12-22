@@ -1,14 +1,7 @@
 {
-  "date": "2026-12-22",
-  "sent": [
-    "CRYPTO:NOT:buy:2026-12-21-23",
-    "OPT:NIFTY:PE:2026-12-22",
-    "CRYPTO:SC:sell:2026-12-22-18",
-    "CRYPTO:SLP:sell:2026-12-22-18",
-    "CRYPTO:STBL:sell:2026-12-22-18",
-    "CRYPTO:STEEM:sell:2026-12-22-18"
-  ],
-  "trades_today": 6,
-  "loss_at_risk": 3000.0,
-  "crypto_offset": 480
+  "date": "2026-12-23",
+  "sent": [],
+  "trades_today": 0,
+  "loss_at_risk": 0.0,
+  "crypto_offset": 520
 }
