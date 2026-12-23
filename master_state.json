@@ -1,7 +1,9 @@
 {
   "date": "2026-12-23",
-  "sent": [],
-  "trades_today": 0,
-  "loss_at_risk": 0.0,
-  "crypto_offset": 520
+  "sent": [
+    "CRYPTO:US:sell:2026-12-23-03"
+  ],
+  "trades_today": 1,
+  "loss_at_risk": 500.0,
+  "crypto_offset": 560
 }
