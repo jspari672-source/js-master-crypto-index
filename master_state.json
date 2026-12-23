@@ -3,9 +3,10 @@
   "sent": [
     "CRYPTO:US:sell:2026-12-23-03",
     "CRYPTO:XEC:sell:2026-12-23-10",
-    "CRYPTO:YGG:sell:2026-12-23-10"
+    "CRYPTO:YGG:sell:2026-12-23-10",
+    "CRYPTO:AAVE:buy:2026-12-23-17"
   ],
-  "trades_today": 3,
-  "loss_at_risk": 1500.0,
-  "crypto_offset": 3
+  "trades_today": 4,
+  "loss_at_risk": 2000.0,
+  "crypto_offset": 43
 }
