@@ -1,12 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sent": [
-    "CRYPTO:US:sell:2026-12-23-03",
-    "CRYPTO:XEC:sell:2026-12-23-10",
-    "CRYPTO:YGG:sell:2026-12-23-10",
-    "CRYPTO:AAVE:buy:2026-12-23-17"
+    "CRYPTO:ASTR:buy:2026-12-23-22",
+    "CRYPTO:AVA:buy:2026-12-23-22"
   ],
-  "trades_today": 4,
-  "loss_at_risk": 2000.0,
-  "crypto_offset": 43
+  "trades_today": 2,
+  "loss_at_risk": 1000.0,
+  "crypto_offset": 83
 }
