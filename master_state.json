@@ -1,14 +1,7 @@
 {
-  "date": "2026-12-24",
-  "sent": [
-    "CRYPTO:ASTR:buy:2026-12-23-22",
-    "CRYPTO:AVA:buy:2026-12-23-22",
-    "CRYPTO:BLESS:buy:2026-12-24-02",
-    "CRYPTO:CASHCAT:buy:2026-12-24-02",
-    "CRYPTO:CSPR:buy:2026-12-24-09",
-    "CRYPTO:DGAI:sell:2026-12-24-09"
-  ],
-  "trades_today": 6,
-  "loss_at_risk": 3000.0,
-  "crypto_offset": 203
+  "date": "2026-12-25",
+  "sent": [],
+  "trades_today": 0,
+  "loss_at_risk": 0.0,
+  "crypto_offset": 243
 }
