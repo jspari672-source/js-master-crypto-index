@@ -2,9 +2,11 @@
   "date": "2026-12-25",
   "sent": [
     "CRYPTO:KAIO:sell:2026-12-25-01",
-    "CRYPTO:KCS:sell:2026-12-25-01"
+    "CRYPTO:KCS:sell:2026-12-25-01",
+    "CRYPTO:LTC:buy:2026-12-25-08",
+    "CRYPTO:MANTRA:buy:2026-12-25-08"
   ],
-  "trades_today": 2,
-  "loss_at_risk": 1000.0,
-  "crypto_offset": 283
+  "trades_today": 4,
+  "loss_at_risk": 2000.0,
+  "crypto_offset": 323
 }
