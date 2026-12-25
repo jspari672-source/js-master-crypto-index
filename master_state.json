@@ -1,14 +1,11 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sent": [
-    "CRYPTO:KAIO:sell:2026-12-25-01",
-    "CRYPTO:KCS:sell:2026-12-25-01",
-    "CRYPTO:LTC:buy:2026-12-25-08",
-    "CRYPTO:MANTRA:buy:2026-12-25-08",
-    "CRYPTO:MERL:sell:2026-12-25-15",
-    "CRYPTO:MLK:buy:2026-12-25-15"
+    "CRYPTO:ORBS:sell:2026-12-25-21",
+    "CRYPTO:PIPEDOG:buy:2026-12-25-21",
+    "CRYPTO:PYBOBO:sell:2026-12-25-21"
   ],
-  "trades_today": 6,
-  "loss_at_risk": 3000.0,
-  "crypto_offset": 363
+  "trades_today": 3,
+  "loss_at_risk": 1500.0,
+  "crypto_offset": 403
 }
