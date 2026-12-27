@@ -3,9 +3,12 @@
   "sent": [
     "CRYPTO:CTC:buy:2026-12-27-19",
     "CRYPTO:DAG:sell:2026-12-27-19",
-    "CRYPTO:DMTR:sell:2026-12-27-19"
+    "CRYPTO:DMTR:sell:2026-12-27-19",
+    "CRYPTO:DUSK:sell:2026-12-27-23",
+    "CRYPTO:DYM:sell:2026-12-27-23",
+    "CRYPTO:ENJ:sell:2026-12-27-23"
   ],
-  "trades_today": 3,
-  "loss_at_risk": 1500.0,
-  "crypto_offset": 166
+  "trades_today": 6,
+  "loss_at_risk": 3000.0,
+  "crypto_offset": 206
 }
