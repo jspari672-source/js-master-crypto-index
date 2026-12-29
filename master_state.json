@@ -1,14 +1,9 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sent": [
-    "CRYPTO:LAZIO:buy:2026-12-28-21",
-    "CRYPTO:MAV:buy:2026-12-28-21",
-    "CRYPTO:MON:buy:2026-12-29-04",
-    "CRYPTO:MTL:buy:2026-12-29-04",
-    "CRYPTO:OG:buy:2026-12-29-04",
-    "STOCK:ICICIBANK.NS:2026-12-29"
+    "CRYPTO:RSS3:sell:2026-12-29-20"
   ],
-  "trades_today": 6,
-  "loss_at_risk": 3000.0,
-  "crypto_offset": 406
+  "trades_today": 1,
+  "loss_at_risk": 500.0,
+  "crypto_offset": 446
 }
