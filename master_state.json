@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sent": [
-    "CRYPTO:RSS3:sell:2026-12-29-20",
-    "CRYPTO:SUN:sell:2026-12-30-01",
-    "CRYPTO:THETA:buy:2026-12-30-08",
-    "CRYPTO:TIA:buy:2026-12-30-08",
-    "CRYPTO:TLM:buy:2026-12-30-08",
-    "OPT:NIFTY:PE:2026-12-30"
+    "CRYPTO:XNO:buy:2026-12-30-22",
+    "CRYPTO:XPIN:buy:2026-12-30-22",
+    "CRYPTO:XPR:buy:2026-12-30-22",
+    "CRYPTO:XVS:buy:2026-12-30-22",
+    "CRYPTO:YGG:buy:2026-12-30-22",
+    "CRYPTO:ZBCN:buy:2026-12-30-22"
   ],
   "trades_today": 6,
   "loss_at_risk": 3000.0,
-  "crypto_offset": 566
+  "crypto_offset": 9
 }
