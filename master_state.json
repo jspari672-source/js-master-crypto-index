@@ -1,9 +1,10 @@
 {
   "date": "2026-12-30",
   "sent": [
-    "CRYPTO:RSS3:sell:2026-12-29-20"
+    "CRYPTO:RSS3:sell:2026-12-29-20",
+    "CRYPTO:SUN:sell:2026-12-30-01"
   ],
-  "trades_today": 1,
-  "loss_at_risk": 500.0,
-  "crypto_offset": 446
+  "trades_today": 2,
+  "loss_at_risk": 1000.0,
+  "crypto_offset": 486
 }
