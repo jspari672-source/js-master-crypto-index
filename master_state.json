@@ -2,9 +2,13 @@
   "date": "2026-12-30",
   "sent": [
     "CRYPTO:RSS3:sell:2026-12-29-20",
-    "CRYPTO:SUN:sell:2026-12-30-01"
+    "CRYPTO:SUN:sell:2026-12-30-01",
+    "CRYPTO:THETA:buy:2026-12-30-08",
+    "CRYPTO:TIA:buy:2026-12-30-08",
+    "CRYPTO:TLM:buy:2026-12-30-08",
+    "OPT:NIFTY:PE:2026-12-30"
   ],
-  "trades_today": 2,
-  "loss_at_risk": 1000.0,
-  "crypto_offset": 486
+  "trades_today": 6,
+  "loss_at_risk": 3000.0,
+  "crypto_offset": 526
 }
