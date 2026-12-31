@@ -1,14 +1,9 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sent": [
-    "CRYPTO:XNO:buy:2026-12-30-22",
-    "CRYPTO:XPIN:buy:2026-12-30-22",
-    "CRYPTO:XPR:buy:2026-12-30-22",
-    "CRYPTO:XVS:buy:2026-12-30-22",
-    "CRYPTO:YGG:buy:2026-12-30-22",
-    "CRYPTO:ZBCN:buy:2026-12-30-22"
+    "CRYPTO:DGB:buy:2026-12-31-23"
   ],
-  "trades_today": 6,
-  "loss_at_risk": 3000.0,
-  "crypto_offset": 129
+  "trades_today": 1,
+  "loss_at_risk": 500.0,
+  "crypto_offset": 169
 }
