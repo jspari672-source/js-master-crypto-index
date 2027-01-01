@@ -1,12 +1,11 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sent": [
-    "CRYPTO:DGB:buy:2026-12-31-23",
-    "CRYPTO:DYM:buy:2027-01-01-03",
-    "CRYPTO:EGL1:sell:2027-01-01-03",
-    "CRYPTO:EQTY:sell:2027-01-01-03"
+    "CRYPTO:IOTA:buy:2027-01-01-19",
+    "CRYPTO:KAIO:sell:2027-01-01-19",
+    "CRYPTO:KCS:sell:2027-01-01-19"
   ],
-  "trades_today": 4,
-  "loss_at_risk": 2000.0,
-  "crypto_offset": 249
+  "trades_today": 3,
+  "loss_at_risk": 1500.0,
+  "crypto_offset": 289
 }
