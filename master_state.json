@@ -3,9 +3,11 @@
   "sent": [
     "CRYPTO:IOTA:buy:2027-01-01-19",
     "CRYPTO:KAIO:sell:2027-01-01-19",
-    "CRYPTO:KCS:sell:2027-01-01-19"
+    "CRYPTO:KCS:sell:2027-01-01-19",
+    "CRYPTO:NYM:sell:2027-01-02-07",
+    "CRYPTO:ORAI:buy:2027-01-02-07"
   ],
-  "trades_today": 3,
-  "loss_at_risk": 1500.0,
-  "crypto_offset": 329
+  "trades_today": 5,
+  "loss_at_risk": 2500.0,
+  "crypto_offset": 369
 }
